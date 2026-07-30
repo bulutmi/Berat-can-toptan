@@ -43,9 +43,13 @@ img, video, iframe { max-width: 100%; }
    HERO BÖLÜMÜ (AYDINLIK)
    ========================================================================== */
 .hero-section { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; width: 100%; background: #fff; color: #000; }
-.hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center; filter: blur(10px) grayscale(50%); opacity: 0.15; z-index: 1; }
-/* Fontu Eyesome alternatifi Great Vibes yaptık, metni küçültmeyip stili koruduk */
+
+/* Bulanıklık (blur) 5px'e düşürüldü, Opaklık (opacity) 0.60'a çıkarıldı */
+.hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center; filter: blur(5px) grayscale(30%); opacity: 0.6; z-index: 1; }
+
+/* Font zaten 'Great Vibes' olarak ayarlı */
 .hero-title { font-family: 'Great Vibes', cursive; font-size: clamp(4rem, 12vw, 9rem); font-weight: 400; line-height: 1; text-transform: none; position: relative; z-index: 2; margin-bottom: 20px; }
+
 .hero-logo { max-width: 250px; height: auto; position: relative; z-index: 2; }
 
 /* ==========================================================================
